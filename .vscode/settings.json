@@ -1,0 +1,3 @@
+{
+    "python.defaultInterpreterPath": "${workspaceFolder}\\.venv-chroma\\Scripts\\python.exe"
+}
