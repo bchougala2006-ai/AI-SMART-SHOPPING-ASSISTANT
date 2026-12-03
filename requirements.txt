@@ -1,1 +1,5 @@
 scikit-learn>=1.2
+beautifulsoup4
+requests
+lxml
+pandas

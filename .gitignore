@@ -2,3 +2,10 @@
 __pycache__/
 *.pyc
 .env
+# Local Databases & Vector Stores
+*.db
+*.sqlite
+*.sqlite3
+chroma_db/
+data/raw/*.csv
+data/processed/*.json
